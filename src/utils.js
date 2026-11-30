@@ -1,6 +1,6 @@
 // Constantes, formato y validaciones compartidas.
 
-export const NOMBRE_TIENDA = 'Mi Tienda' // cambiar cuando se defina la temática
+export const NOMBRE_TIENDA = 'TechZone'
 
 // Valores exactos del contrato (respetar mayúsculas)
 export const ROLES = { CLIENTE: 'Cliente', ADMIN: 'Administrador' }
